@@ -15,7 +15,7 @@
 ## Propriété intellectuelle & Crédits
 
 - **SAOW - Legion** est un projet communautaire développé par **Jungleis** avec l'autorisation de l'équipe de **SAOWorld**.
-- L'ensemble des **textures, modèles 3D, icônes, statistiques et données de jeu** utilisés dans l'application restent la propriété intellectuelle exclusive de **SAOWorld** **(https://saoworld.net/fr)** et de leurs ayants droit respectifs.
+- L'ensemble des **textures, modèles 3D, icônes, statistiques et données de jeu** utilisés dans l'application restent la propriété intellectuelle exclusive de **SAOWorld** **https://saoworld.net/fr** et de leurs ayants droit respectifs.
 - Ces ressources ne sont **pas** libres de droits et ne doivent pas être extraites, redistribuées ou réutilisées en dehors de **SAOW - Legion** sans l'accord explicite de leurs propriétaires.
 - *Sword Art Online* est une marque déposée appartenant à ses ayants droit respectifs (Reki Kawahara / ASCII Media Works / Bandai Namco). Ce projet est à but non lucratif.
 
